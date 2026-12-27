@@ -1,0 +1,7 @@
+{
+ "model": "dkt",
+ "seed": 2,
+ "auc": 0.718,
+ "rmse": 0.458,
+ "answers": 29711
+}

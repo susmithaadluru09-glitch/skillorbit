@@ -1,0 +1,18 @@
+# Private: keys and saved data
+.env
+.env.*
+!.env.example
+*.db
+*.db-*
+
+# Made by tools
+node_modules/
+dist/
+__pycache__/
+.pytest_cache/
+.venv/
+tests/screenshots/
+
+# Design notes for AI tools; the project doesn't use them
+.agents/
+skills-lock.json

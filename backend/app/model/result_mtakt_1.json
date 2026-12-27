@@ -1,0 +1,19 @@
+{
+ "model": "mtakt",
+ "seed": 1,
+ "auc": 0.73,
+ "rmse": 0.454,
+ "answers": 29711,
+ "persistence": {
+  "rmse": 0.286,
+  "rmse_guessing_average": 0.293
+ },
+ "decomposition": {
+  "rmse": 0.166,
+  "rmse_guessing_average": 0.166
+ },
+ "velocity": {
+  "rmse": 0.087,
+  "rmse_guessing_average": 0.113
+ }
+}

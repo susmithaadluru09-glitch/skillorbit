@@ -1,0 +1,74 @@
+{
+ "data": "simulated learners",
+ "learners": {
+  "train": 2400,
+  "tune": 300,
+  "test": 600
+ },
+ "models": [
+  {
+   "model": "bkt",
+   "runs": 1,
+   "answers": 29711,
+   "auc": 0.64,
+   "auc_low": 0.64,
+   "auc_high": 0.64,
+   "rmse": 0.48,
+   "rmse_low": 0.48,
+   "rmse_high": 0.48
+  },
+  {
+   "model": "dkt",
+   "runs": 3,
+   "answers": 29711,
+   "auc": 0.718,
+   "auc_low": 0.718,
+   "auc_high": 0.719,
+   "rmse": 0.458,
+   "rmse_low": 0.458,
+   "rmse_high": 0.459
+  },
+  {
+   "model": "akt",
+   "runs": 3,
+   "answers": 29711,
+   "auc": 0.727,
+   "auc_low": 0.726,
+   "auc_high": 0.727,
+   "rmse": 0.455,
+   "rmse_low": 0.455,
+   "rmse_high": 0.455
+  },
+  {
+   "model": "mtakt",
+   "runs": 3,
+   "answers": 29711,
+   "auc": 0.729,
+   "auc_low": 0.729,
+   "auc_high": 0.73,
+   "rmse": 0.454,
+   "rmse_low": 0.454,
+   "rmse_high": 0.454
+  }
+ ],
+ "behaviour": {
+  "persistence": {
+   "rmse": 0.286,
+   "rmse_guessing_average": 0.293
+  },
+  "decomposition": {
+   "rmse": 0.165,
+   "rmse_guessing_average": 0.166
+  },
+  "velocity": {
+   "rmse": 0.08,
+   "rmse_guessing_average": 0.113
+  }
+ },
+ "hint_check": {
+  "wrong_hints": 414,
+  "caught": 414,
+  "built_in_hints": 378,
+  "built_in_passed": 378
+ }
+}

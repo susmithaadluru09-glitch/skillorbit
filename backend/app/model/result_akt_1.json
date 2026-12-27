@@ -1,0 +1,7 @@
+{
+ "model": "akt",
+ "seed": 1,
+ "auc": 0.727,
+ "rmse": 0.455,
+ "answers": 29711
+}

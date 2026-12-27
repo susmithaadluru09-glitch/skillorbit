@@ -1,0 +1,7 @@
+{
+ "model": "bkt",
+ "seed": 0,
+ "auc": 0.64,
+ "rmse": 0.48,
+ "answers": 29711
+}

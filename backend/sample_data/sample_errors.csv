@@ -1,0 +1,4 @@
+student_id,name,program,semester,target_role,skill_id,record_type,value,date
+STU-9003,Maya Verma,B.Tech Computer Science,15,ml_engineer,python,assessment,85,2026-12-10
+STU-9004,,B.Tech Data Science & AI,6,unknown_role,quantum_magic,assessment,140,12/10/2026
+STU-9005,Dev Nair,B.Tech Computer Science,4,backend_eng,sql,quiz,72,2026-12-15

@@ -1,0 +1,6 @@
+student_id,name,program,semester,target_role,skill_id,record_type,value,date
+STU-9001,Anika Deshmukh,B.Tech Data Science & AI,6,ml_engineer,python,assessment,88,2026-12-10
+STU-9001,Anika Deshmukh,B.Tech Data Science & AI,6,ml_engineer,scikit_learn,project,4.5,2026-12-14
+STU-9001,Anika Deshmukh,B.Tech Data Science & AI,6,ml_engineer,docker,course,1,2026-12-18
+STU-9002,Rishabh Kulkarni,B.Tech Computer Science,5,fullstack_dev,react,assessment,79,2026-12-12
+STU-9002,Rishabh Kulkarni,B.Tech Computer Science,5,fullstack_dev,typescript,project,4.2,2026-12-16
